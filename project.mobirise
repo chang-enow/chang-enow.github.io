@@ -1,0 +1,152 @@
+{
+  "settings": {
+    "name": "changenow",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      },
+      "additionalSetColors": [
+        "#2b2b36"
+      ]
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "5.9.13",
+    "siteFonts": [],
+    "favicon": "@PROJECT_PATH@/assets/images/changenow_1.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nsitemap: https://chang-enow.github.io/sitemap.xml",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://chang-enow.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "wfcnryltup",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 2,
+    "versionPublish": "5.9.13"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "ChangeNOW™ | Home Official Site",
+        "meta_descr": "Not only is ChangeNOW safe, it is fast and efficient. It is more secure than most centralized cryptocurrency exchanges since it does not keep your funds. Invezz.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <img src=\"@PROJECT_PATH@/assets/images/changenow.png\" alt=\"Changenow\">\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_anchor": "image04-0",
+          "_isUserblock": true,
+          "_cid": "vff3BTmWfU",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#edefeb",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#edefeb"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\" checked>\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"0\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"0\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"12\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#2b2b36\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"@PROJECT_PATH@/assets/images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#2b2b36\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"@PROJECT_PATH@/assets/images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\"><b>ChangeNOW: Instant Crypto Exchange for a Borderless Digital Economy</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>How a Non-Custodial Swap Platform Is Simplifying Cryptocurrency Access, Trading, and Cross-Chain Utility</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">Cryptocurrency has matured far beyond its early reputation as a niche experiment for technologists and speculators. Today, digital assets are used for payments, trading, decentralized finance, remittances, treasury diversification, and global value transfer. Yet one challenge continues to shape the user experience across the crypto economy: accessibility. For many people, buying, exchanging, and moving crypto still feels unnecessarily complicated. Users often face long registration processes, custodial risks, fragmented liquidity, withdrawal limits, and technical friction when switching between assets or networks.<br><br>This is where ChangeNOW has carved out a distinctive place in the market. ChangeNOW is a cryptocurrency exchange platform designed around speed, simplicity, and non-custodial asset conversion. Instead of functioning like a traditional centralized exchange that requires users to deposit funds into an account and trade through an order-book interface, ChangeNOW focuses on enabling users to swap one cryptocurrency for another quickly and with minimal complexity. Its appeal lies in reducing friction while preserving a level of user control that many crypto participants value.<br><br>In a digital asset industry often divided between fully centralized convenience and fully decentralized but complex tools, ChangeNOW occupies an important middle ground. It aims to deliver fast and flexible exchange services without forcing users into a deeply technical or heavily custodial workflow. As the crypto ecosystem becomes increasingly multichain and global, platforms like ChangeNOW are becoming more relevant because they address one of the most practical needs in the space: seamless asset exchange.</p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>What Is ChangeNOW?</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">ChangeNOW is a non-custodial instant cryptocurrency exchange platform that allows users to swap digital assets across a wide range of coins and tokens. The service is built to let users convert one asset into another without needing to create a conventional trading account, manage an exchange wallet balance, or interact with a complex trading interface. In many cases, the process is straightforward: the user selects the asset they want to send, chooses the asset they want to receive, enters the destination wallet address, and completes the transaction.<br><br>The platform then processes the exchange by sourcing the relevant liquidity and delivering the swapped asset to the specified wallet. Because the user is not expected to maintain custody of funds on the platform for extended periods, ChangeNOW appeals to those who prefer a more direct and controlled way of interacting with crypto markets.<br><br>This model is particularly useful for users who do not want to actively trade but simply need to convert assets for practical reasons. Someone may want to move from Bitcoin to a stablecoin, convert Ethereum into another network token for onchain activity, or swap into a payment-friendly asset before transferring funds abroad. Instead of navigating multiple interfaces and exchange functions, users can accomplish the task through a simpler conversion flow.<br></p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>The Core Value Proposition</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">The central value proposition of ChangeNOW is that it removes many of the barriers traditionally associated with crypto exchange services. Historically, users had to choose between centralized exchanges, which are often easy to use but custodial, and decentralized exchanges, which preserve user control but can be difficult for newcomers and are usually limited by specific blockchain ecosystems. ChangeNOW attempts to combine ease of use with a more user-directed asset flow.<br><br>Its non-custodial positioning is one of its strongest selling points. In a custodial exchange, users deposit funds into wallets controlled by the platform. This introduces counterparty risk. If the platform is hacked, frozen, or mismanaged, user funds may be at risk. ChangeNOW reduces this exposure by facilitating exchanges directly from the user’s originating wallet to their receiving wallet, without requiring long-term custody on the platform.<br><br>Another major part of the value proposition is speed. In crypto, market volatility can make delays costly. A platform that takes too long to process a conversion may leave users exposed to unfavorable price swings. ChangeNOW emphasizes relatively fast exchange execution, which can be especially useful in a market where price conditions change quickly.<br><br>The service also emphasizes breadth of support. In a fragmented digital asset landscape with hundreds of meaningful networks and thousands of tokens, users need platforms that can handle multiple ecosystems. ChangeNOW’s relevance grows from its support for a broad range of crypto assets and use cases, from simple swaps to broader ecosystem access.</p>\n              </div>\n            </div>\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>How ChangeNOW Works</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">The user experience on ChangeNOW is designed to be intuitive. A typical swap follows a basic sequence.<br><br>First, the user selects the cryptocurrency they want to send and the cryptocurrency they want to receive. The platform then presents an estimated exchange rate and transaction details. Depending on the pair and market conditions, users may be able to choose between floating and fixed-rate options. A floating rate allows the final amount to reflect current market movement during processing, while a fixed rate aims to lock in a quoted conversion level for a certain period.<br><br>Next, the user provides the receiving wallet address for the output asset. This is important because ChangeNOW is built around direct delivery rather than storing the output in an internal account balance. Once the user confirms the details, they send the input cryptocurrency to the deposit address generated by the platform.<br><br>After the deposit is detected and processed, ChangeNOW executes the conversion and sends the resulting funds to the user’s destination wallet. This flow feels much closer to a service transaction than to traditional exchange trading. The platform acts as an exchange facilitator rather than a place where users actively hold and manage balances over time.<br><br>This simplicity makes the platform appealing to casual users, cross-chain participants, and even experienced users who simply want a fast operational tool rather than a full-service exchange environment.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Why ChangeNOW Matters in the Current Crypto Market</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">The crypto market is no longer centered around just a handful of coins and exchanges. It is now a diverse and fragmented ecosystem spread across Layer 1s, Layer 2s, token standards, bridges, decentralized apps, and payment systems. As a result, the act of “just swapping crypto” has become more operationally complex than many outsiders realize.<br><br>A user may hold Bitcoin but need stablecoins on another chain. Another may have Ethereum but want a lower-fee token for routine transfers. A DeFi participant may need to move quickly between ecosystems to capture opportunities or manage risk. In all of these scenarios, friction matters. Every extra step introduces delay, complexity, and room for error.<br><br>ChangeNOW matters because it reduces this friction. It gives users a practical bridge between different crypto assets without requiring them to become expert traders or navigate every layer of infrastructure manually. In that sense, the platform serves an important utility role within the broader ecosystem.<br><br>It also reflects a wider trend in crypto product design: people increasingly value outcome-based tools over complex infrastructure exposure. Most users do not want to study market mechanics every time they need to convert one asset into another. They want a service that works quickly, clearly, and reliably. ChangeNOW addresses that demand.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Advantages of Using ChangeNOW</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">One of the biggest advantages of ChangeNOW is ease of use. The platform is designed for straightforward conversions rather than active trading complexity. This makes it attractive to newcomers and efficient for experienced users.<br><br>A second advantage is its non-custodial exchange flow. Since users generally retain control over their wallets and only send assets for the purpose of completing a specific conversion, the need to leave funds sitting on an exchange is reduced. This can be especially appealing in an industry where exchange failures have had serious consequences.<br><br>Another advantage is broad asset coverage. The ability to exchange across many cryptocurrencies and blockchain ecosystems makes the platform operationally useful. A narrow exchange may force users into multiple accounts and extra steps, while broad support creates convenience.<br><br>There is also the matter of speed and flexibility. For users making practical transfers, treasury reallocations, or time-sensitive market decisions, fast conversion is valuable. If fixed-rate options are available, that can also reduce uncertainty during volatile periods.<br><br>Finally, ChangeNOW can be useful for cross-border utility. Because cryptocurrencies are increasingly used for international transfers and alternative financial access, a fast exchange service can help users move between assets that better suit local needs, merchant preferences, or remittance goals.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Challenges and Limitations</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">Despite its strengths, ChangeNOW is not a perfect solution for every type of crypto user. One limitation is that it is not primarily designed for advanced traders who rely on deep charting tools, order books, derivatives, or complex execution strategies. Users seeking a comprehensive trading terminal may prefer traditional centralized exchanges or specialized trading platforms.<br><br>There is also the broader issue of market conditions. Exchange rates, available liquidity, and processing times can vary depending on the asset pair and network congestion. While instant exchange platforms simplify the front-end experience, they still operate within the realities of blockchain infrastructure and market volatility.<br><br>Users should also remain aware of network fees and the importance of entering wallet addresses correctly. Non-custodial convenience does not remove the irreversible nature of blockchain transactions. As with any crypto service, user diligence remains essential.<br><br>Regulatory considerations may also affect how services like ChangeNOW operate in different jurisdictions. The crypto industry continues to evolve under changing compliance frameworks, and users should understand the rules relevant to their region.</p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>ChangeNOW in the Broader Evolution of Crypto Services</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">The rise of platforms like ChangeNOW shows that the crypto industry is entering a more mature phase. In the early days, users tolerated technical friction because experimentation itself was part of the appeal. Today, expectations are different. People want crypto services to be fast, intuitive, and practical. They want tools that solve real problems without forcing them to learn every technical detail behind the scenes.<br><br>ChangeNOW fits into this shift by offering infrastructure wrapped in simplicity. It does not attempt to be everything at once. Instead, it focuses on one of the most important recurring needs in crypto: exchanging value across assets efficiently. That focus gives it a clear role in a crowded market.<br><br>As digital assets continue to integrate into commerce, payments, DeFi, and international value transfer, the demand for smooth conversion tools will likely grow. Multichain ecosystems and token diversity are expanding, not shrinking. In that environment, platforms that can reduce conversion friction while preserving user control have a meaningful place.<br></p>\n              </div>\n            </div><div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b>Conclusion</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">ChangeNOW has established itself as a practical and user-focused solution in the cryptocurrency exchange landscape. By emphasizing simplicity, speed, and a non-custodial exchange experience, it addresses one of the most common pain points in crypto: the difficulty of moving between assets efficiently.<br><br>Its importance lies not in trying to replace every kind of exchange, but in doing one job well—making crypto swaps easier. For users who value direct wallet-to-wallet conversion, broad asset support, and reduced custodial exposure, ChangeNOW offers a compelling alternative to more complex or more restrictive platforms.<br><br>In a market defined by fragmentation, volatility, and rapid innovation, convenience is not a trivial feature. It is a strategic advantage. ChangeNOW’s model reflects a larger truth about the future of crypto: adoption grows when usability improves. If digital assets are to become a normal part of everyday finance, users will need tools that feel less intimidating and more efficient.<br><br>That is why ChangeNOW matters. It helps transform cryptocurrency exchange from a specialist activity into a more accessible everyday function—one swap at a time.</p>\n              </div>\n            </div>\n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_anchor": "article07-1",
+          "_isUserblock": true,
+          "_cid": "vff3C9vjl1",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
